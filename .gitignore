@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android local config
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Generated APKs / bundles
+*.apk
+*.aab
+*.ap_
+
+# Signing and secrets
+*.jks
+*.keystore
+*.properties.local
+
+# Logs
+*.log
+
+# Keep the Gradle wrapper binary committed.
+!gradle/wrapper/gradle-wrapper.jar
